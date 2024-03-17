@@ -10,4 +10,9 @@ Welcome to the 7376212AD101_Golang wiki!
 ![image](https://github.com/StormAbishek/7376212AD101_Golang/assets/115547703/8db46baa-1f5b-40d8-8ffb-77b4b8797f94)
 ![image](https://github.com/StormAbishek/7376212AD101_Golang/assets/115547703/ed9fcc3d-dfb6-493d-b11e-93fb2881cb55)
 ![image](https://github.com/StormAbishek/7376212AD101_Golang/assets/115547703/593a508d-045a-4554-9ef9-246716d8dc40)
+8.Installed Docker.
+9.Created a Docker file.
+![image](https://github.com/StormAbishek/7376212AD101_Golang/assets/115547703/5c523945-926e-4f79-a373-92a53331a013)
+
+
 
