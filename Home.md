@@ -13,6 +13,7 @@ Welcome to the 7376212AD101_Golang wiki!
 8.Installed Docker.
 9.Created a Docker file.
 ![image](https://github.com/StormAbishek/7376212AD101_Golang/assets/115547703/5c523945-926e-4f79-a373-92a53331a013)
+![image](https://github.com/StormAbishek/7376212AD101_Golang/assets/115547703/111ab3af-fe92-45df-b822-d36b8d4f2d3f)
 
 
 
